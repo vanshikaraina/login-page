@@ -1,145 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login Page</title>
-<style>
-  * {
-    box-sizing: border-box;
-  }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-  body {
-    font-family: "Poppins", sans-serif;
-    background: linear-gradient(135deg, #1e3c72, #2a5298);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-    backdrop-filter: blur(5px);
-  }
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            backdrop-filter: blur(5px);
+        }
 
-  .login-container {
-    background: rgba(255, 255, 255, 0.15);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-    padding: 2.5rem 3rem;
-    border-radius: 1.5rem;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    width: 340px;
-    text-align: center;
-    color: #fff;
-  }
+        .login-container {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 2.5rem 3rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 340px;
+            text-align: center;
+            color: #fff;
+        }
 
-  h2 {
-    margin-bottom: 1.5rem;
-    letter-spacing: 1px;
-    font-weight: 600;
-  }
+        h2 {
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
 
-  .input-group {
-    margin-bottom: 1.2rem;
-    text-align: left;
-  }
+        .input-group {
+            margin-bottom: 1.2rem;
+            text-align: left;
+        }
 
-  label {
-    display: block;
-    margin-bottom: 0.4rem;
-    font-weight: 500;
-    font-size: 0.95rem;
-    color: #e0e0e0;
-  }
+        label {
+            display: block;
+            margin-bottom: 0.4rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: #e0e0e0;
+        }
 
-  input {
-    width: 100%;
-    padding: 0.75rem;
-    border: none;
-    border-radius: 0.7rem;
-    font-size: 1rem;
-    background: rgba(255, 255, 255, 0.2);
-    color: #fff;
-    outline: none;
-    transition: all 0.3s ease;
-  }
+        input {
+            width: 100%;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 0.7rem;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            outline: none;
+            transition: all 0.3s ease;
+        }
 
-  input::placeholder {
-    color: #ccc;
-  }
+        input::placeholder {
+            color: #ccc;
+        }
 
-  input:focus {
-    background: rgba(255, 255, 255, 0.3);
-    box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
-  }
+        input:focus {
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+        }
 
-  button {
-    background: linear-gradient(90deg, #36d1dc, #5b86e5);
-    border: none;
-    color: white;
-    padding: 0.9rem;
-    width: 100%;
-    font-size: 1rem;
-    font-weight: 600;
-    border-radius: 0.7rem;
-    cursor: pointer;
-    transition: 0.3s ease;
-    letter-spacing: 0.5px;
-  }
+        button {
+            background: linear-gradient(90deg, #36d1dc, #5b86e5);
+            border: none;
+            color: white;
+            padding: 0.9rem;
+            width: 100%;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 0.7rem;
+            cursor: pointer;
+            transition: 0.3s ease;
+            letter-spacing: 0.5px;
+        }
 
-  button:hover {
-    background: linear-gradient(90deg, #5b86e5, #36d1dc);
-    transform: scale(1.03);
-  }
+        button:hover {
+            background: linear-gradient(90deg, #5b86e5, #36d1dc);
+            transform: scale(1.03);
+        }
 
-  /* Optional subtle animation */
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-      transform: translateY(-20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
+        /* Optional subtle animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
 
-  .login-container {
-    animation: fadeIn 1s ease;
-  }
-</style>
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .login-container {
+            animation: fadeIn 1s ease;
+        }
+    </style>
 
 </head>
+
 <body>
-  <div class="login-container">
-    <h2>Login</h2>
-    <form id="loginForm">
-      <div class="input-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" placeholder="Enter your email" required>
-      </div>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
 
-      <div class="input-group">
-        <label for="password">Password</label>
-        <input type="password" id="password" placeholder="Enter your password" required>
-      </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
 
-      <button type="submit">Login</button>
-    </form>
-  </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
 
-  <script>
-    const form = document.getElementById('loginForm');
+    <script>
+        const form = document.getElementById('loginForm');
 
-    form.addEventListener('submit', function(event) {
-    //   event.preventDefault(); // prevents page refresh  //slow it to 3g on network(insepect mia jakr)
+        form.addEventListener('submit', function (event) {
+            event.preventDefault(); // prevents page refresh  //slow it to 3g on network(insepect mia jakr)
 
-      const email = document.getElementById('email').value;
-      const password = document.getElementById('password').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
 
-      console.log("Email:", email);
-      console.log("Password:", password);
-    });
-  </script>
+            console.log("Email:", email);
+            console.log("Password:", password);
+        });
+    </script>
 </body>
+
 </html>
